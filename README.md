@@ -1,6 +1,9 @@
 # Image Editor
 
-A simple Next.js app for quick image edits using Cloudinary. Authentication is via Clerk and data is stored in MongoDB Atlas. Stripe keys can also be used for payment services
+<img width="1451" height="671" alt="Screenshot 2025-08-24 at 3 37 59 PM" src="https://github.com/user-attachments/assets/4f4f3e33-8863-412e-bd7f-35e207014472" />
+
+
+A Next.js app for quick image edits using Cloudinary. Authentication is via Clerk and data is stored in MongoDB Atlas. Stripe keys can also be used for payment services
 
 ## Features
 
